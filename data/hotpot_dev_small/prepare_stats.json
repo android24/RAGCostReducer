@@ -1,0 +1,9 @@
+{
+  "num_examples": 300,
+  "num_chunks": 5656,
+  "chunk_size": 3,
+  "stride": 2,
+  "avg_chunks_per_example": 18.85333333333333,
+  "corpus_path": "data/hotpot_dev_small/hotpot_corpus.jsonl",
+  "eval_path": "data/hotpot_dev_small/hotpot_eval.json"
+}

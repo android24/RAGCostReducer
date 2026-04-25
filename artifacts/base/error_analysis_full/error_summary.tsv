@@ -1,0 +1,7 @@
+category	count	fraction
+correct	27	0.2700
+partial_answer	21	0.2100
+retrieval_failure	19	0.1900
+ambiguity_or_wrong_entity	14	0.1400
+unknown_output	11	0.1100
+yesno_reasoning_error	8	0.0800

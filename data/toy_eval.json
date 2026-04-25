@@ -1,0 +1,5 @@
+[
+  {"q": "Why is HotpotQA suitable for studying early-exit retrieval in RAG?", "answer": "It is a multi-hop QA benchmark with supporting facts."},
+  {"q": "Why can token-budgeted generation reduce latency in RAG?", "answer": "It reduces long prompts and prefill cost by keeping only useful evidence."},
+  {"q": "Why might a course project avoid using FAISS?", "answer": "Because scikit-learn cosine similarity is easier to reproduce for small projects."}
+]

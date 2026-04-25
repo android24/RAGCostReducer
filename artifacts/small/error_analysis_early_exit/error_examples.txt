@@ -1,0 +1,158 @@
+## yesno_reasoning_error (3)
+
+Q: Were Scott Derrickson and Ed Wood of the same nationality?
+Gold: yes
+Pred: no
+Context snippet: Woodson and its accompanying Woodson Lake and Wood Hollow are the namesake for Ed Wood Sr., a prominent plantation owner, trader, and businessman at the turn of the 20th century. Title: Ed Wood. Edward Davis Wood Jr. Ed Wood is a 1994 American biographical period comedy-drama film directed and produced by Tim Burton, and starring Johnny Depp as cult filmmaker Ed Wood. Title: Ed Wood (film). Woodson is adjacent to the Wood Plantation, the largest of the plantations own by Ed Wood Sr. Scott Parkin (born 1969, Garland, Texas is an anti-war, environmental and global justice organizer, former community college history instructor, and a founding member of the Houston Global Awareness Collective. F
+
+Q: Are Local H and For Against both from the United States?
+Gold: yes
+Pred: No
+Context snippet: Title: Local H. Local H is an American rock band originally formed by guitarist and vocalist Scott Lucas, bassist Matt Garcia, drummer Joe Daniels, and lead guitarist John Sparkman in Zion, Illinois in 1987. The members all met in high school in 1987 and founded Local H three years later. The ordinance, entitled Measure H, was passed by referendum on March 2, 2004. Since the enactment of the ordinance, Mendocino County has been added to an international list of "GMO free zones." Pre-emptive statutes banning local municipalities from such ordinances have now become widespread with adoption in sixteen states. Trump's proposals regarding H-1B visas frequently changed throughout his presidential
+
+Q: Are Giuseppe Verdi and Ambroise Thomas both Opera composers ?
+Gold: yes
+Pred: no
+Context snippet: Giuseppe Fortunino Francesco Verdi (] ; 9 or 10 October 1813 – 27 January 1901) was an Italian opera composer. Title: Giuseppe Verdi. His stage repertoire included Belmonte in Wolfgang Amadeus Mozart's "Die Entführung aus dem Serail", Chapelou in Adolphe Adam's "Le postillon de Lonjumeau", Count Almaviva in Gioachino Rossini's "The Barber of Seville", Daniel in Franz Lehár's "The Merry Widow", the Duke of Mantua in Giuseppe Verdi's "Rigoletto", Gabriel von Eisenstein in Johann Strauss II's "Die Fledermaus", Indigo in Strauss' "Indigo und die vierzig Räuber", Jeník in Bedřich Smetana's "The Bartered Bride", Paolino in Domenico Cimarosa's "Il matrimonio segreto", Pâris in Jacques Offenbach's "
+
+
+## retrieval_failure (34)
+
+Q: What government position was held by the woman who portrayed Corliss Archer in the film Kiss and Tell?
+Gold: Chief of Protocol
+Pred: no
+Context snippet: Kiss and Tell is a 1945 American comedy film starring then 17-year-old Shirley Temple as Corliss Archer. A Kiss for Corliss is a 1949 American comedy film directed by Richard Wallace and written by Howard Dimsdale. Meet Corliss Archer is an American television sitcom that aired on CBS (July 13, 1951 - August 10, 1951) and in syndication via the Ziv Company from April to December 1954. Title: Meet Corliss Archer (TV series). Title: A Kiss for Corliss. Title: Kiss and Tell (1945 film). It is a sequel to the 1945 film "Kiss and Tell". "A Kiss for Corliss" was retitled "Almost a Bride" before release and this title appears in the title sequence. She is best known in animation for voicing Judy Je
+
+Q: The director of the romantic comedy "Big Stone Gap" is based in what New York city?
+Gold: Greenwich Village, New York City
+Pred: no
+Context snippet: Big Stone Gap is a 2014 American drama romantic comedy film written and directed by Adriana Trigiani and produced by Donna Gigliotti for Altar Identity Studios, a subsidiary of Media Society. Title: Big Stone Gap (film). Based on Trigiani's 2000 best-selling novel of the same name, the story is set in the actual Virginia town of Big Stone Gap circa 1970s. Stone as Stone Stanley Productions. The Stones is a sitcom television series that starred Robert Klein, Judith Light, Lindsay Sloane and Jay Baruchel as the Stone family that are divorced but still live under the same roof. Stone Stanley Entertainment is an American film and television production company, founded in 1990 by David G. Title: 
+
+Q: The arena where the Lewiston Maineiacs played their home games can seat how many people?
+Gold: 3,677 seated
+Pred: yes
+Context snippet: They previously played their home games in the Metrapark which had a max capacity of 9,000 for hockey games. Title: Lewiston Maineiacs. The Lewiston Maineiacs were a junior ice hockey team of the Quebec Major Junior Hockey League based in Lewiston, Maine. The main rink can seat up to 1,400 people and is the home to the Niagara Purple Eagles men's ice hockey team, which plays in Atlantic Hockey. The arena was formerly home to the women's ice hockey team, which played in College Hockey America. The Lewiston Maineiacs finished first overall in the regular season winning their first Jean Rougeau Trophy. When Boston University left the America East Conference for the Patriot League in July 2013, 
+
+Q: What year did Guns N Roses perform a promo for a movie starring Arnold Schwarzenegger as a former New York Police detective?
+Gold: 1999
+Pred: 1937
+Context snippet: Guns N' Roses is an American hard rock band formed in Los Angeles, California in 1985 by members of Hollywood Rose and L.A. Title: Guns N' Roses discography. Guns N' Roses signed a deal with Geffen Records in 1986, after the independently released EP "Live ?! He is best known as the former drummer and co-songwriter of the hard rock band Guns N' Roses, with whom he achieved worldwide success in the late 1980s. Adler was fired from Guns N' Roses over his heroin addiction in 1990, following which he reformed his old band Road Crew and briefly joined BulletBoys, which both proved unsuccessful. In addition to films and television, he has appeared in music videos for AC/DC, Bon Jovi, and Guns N' R
+
+Q: Brown State Fishing Lake is in a country that has a population of how many inhabitants ?
+Gold: 9,984
+Pred: no
+Context snippet: Title: Brown State Fishing Lake. Brown State Fishing Lake (sometimes also known as Brown State Fishing Lake And Wildlife Area) is a protected area in Brown County, Kansas in the United States. Fishing Lake is a lake in the Canadian province of Saskatchewan. Title: Osage State Fishing Lake. Title: Fishing Lake. The lake is owned by the State of Kansas. Shawnee State Fishing Lake is approximately eight miles northwest of Topeka, Kansas, and is in northern Shawnee County, Kansas. Title: Neosho State Fishing Lake. It has a surface area of 140 acres, The parkland in which the lake is contained has 366 acreas of land, mostly tall grass prairie with numerous wooded areas. Title: Shawnee State Fishi
+
+
+## ambiguity_or_wrong_entity (19)
+
+Q: What science fantasy young adult series, told in first person, has a set of companion books narrating the stories of enslaved worlds and alien species?
+Gold: Animorphs
+Pred: No
+Context snippet: The Divide trilogy is a fantasy young adult novel trilogy by Elizabeth Kay, which takes place in an alternate universe. It is told in first person, with all six main characters taking turns narrating the books through their own perspectives. Any published young adult or middle grade science fiction or fantasy novel is eligible for the prize, including graphic novels. Animorphs is a science fantasy series of young adult books written by Katherine Applegate and her husband Michael Grant, writing together under the name K. The Andre Norton Award for Young Adult Science Fiction and Fantasy is an annual award presented by the Science Fiction and Fantasy Writers of America (SFWA) to the author of 
+
+Q: Who is older, Annie Morton or Terry Richardson?
+Gold: Terry Richardson
+Pred: Annie Morton
+Context snippet: Annie Morton (born October 8, 1970) is an American model born in Pennsylvania. Title: Annie Morton. Kenton Terry Richardson (born 26 July 1999) is an English professional footballer who plays as a defender for League Two side Hartlepool United. Her older sister was Gretchen Osgood Warren. Lady Gaga x Terry Richardson is a photo-book by American singer Lady Gaga and American photographer Terry Richardson, released on November 22, 2011 by Grand Central Publishing. She has been photographed by Helmut Newton; Peter Lindbergh; Annie Leibovitz; Richard Avedon; Juergen Teller; Paul Jasmin, Mary Ellen Mark and Terry Richardson, and modeled for Donna Karan, Givenchy, Guerlain, Chanel, "Harper's Bazaa
+
+Q: What screenwriter with credits for "Evolution" co-wrote a film starring Nicolas Cage and Téa Leoni?
+Gold: David Weissman
+Pred: no
+Context snippet: The Family Man is a 2000 American romantic comedy-drama film directed by Brett Ratner, written by David Diamond and David Weissman, and starring Nicolas Cage and Téa Leoni. His film credits include "The Family Man" (2000), "Evolution" (2001), and ""When in Rome"" (2010). Dan O'Bannon, drawing upon previous works of science fiction and horror, wrote the screenplay from a story he co-authored with Ronald Shusett. (born April 22, 1946) is an American film director, screenwriter, author, actor, stand-up comedian, journalist, visual artist, and art collector, who rose to fame in the early 1970s for his transgressive cult films. David Weissman is a screenwriter and director. In 1945 he started an 
+
+Q: This singer of A Rather Blustery Day also voiced what hedgehog?
+Gold: Sonic
+Pred: No
+Context snippet: In 2010, she voiced Miles "Tails" Prower in the video game series "Sonic the Hedgehog". Robotnik from "Sonic the Hedgehog", and Pete. "A Rather Blustery Day" is a whimsical song from the Walt Disney musical film featurette, "Winnie the Pooh and the Blustery Day". He is the older brother of actor/comedian Bill Murray, and the two have acted together in several films, including "Caddyshack", "Scrooged", "Ghostbusters II", "The Razor's Edge", and "Groundhog Day". Title: A Rather Blustery Day. He has been a performing stand-up comic for ten years, and is known for his voice impersonations, parodies of rock singers and other vocalists and biting anecdotes about the foibles of ethnic and cultural 
+
+Q: Which performance act has a higher instrument to person ratio, Badly Drawn Boy or Wolf Alice? 
+Gold: Badly Drawn Boy
+Pred: Wolf Alice
+Context snippet: Title: Wolf Alice. Damon Gough, who performs as Badly Drawn Boy, wrote, produced, and played several instruments on the album's eighteen tracks, several of which also feature accompaniment by members of the British indie rock bands Alfie and Doves. Wolf Alice are a four-piece alternative rock band from North London, formed initially as a two-person band in 2010. The discography of English alternative music singer/songwriter Badly Drawn Boy (real name Damon Gough) includes eight studio albums (including two soundtracks), one compilation, six extended plays and twenty-one singles. Title: Badly Drawn Boy discography. About a Boy is the second album by English singer-songwriter Badly Drawn Boy, 
+
+
+## correct (14)
+
+Q: Are the Laleli Mosque and Esma Sultan Mansion located in the same neighborhood?
+Gold: no
+Pred: no
+Context snippet: The Esma Sultan Mansion (Turkish: "Esma Sultan Yalısı" ), a historical yalı (English: waterside mansion ) located at Bosphorus in Ortaköy neighborhood of Istanbul, Turkey and named after its original owner Esma Sultan, is used today as a cultural center after being redeveloped. Title: Esma Sultan Mansion. The Laleli Mosque (Turkish: "Laleli Camii, or Tulip Mosque" ) is an 18th-century Ottoman imperial mosque located in Laleli, Fatih, Istanbul, Turkey. Title: Laleli Mosque. The Sultan Ahmed Mosque or Sultan Ahmet Mosque (Turkish: "Sultan Ahmet Camii" ) is a historic mosque located in Istanbul, Turkey. Esma Sultan (21 March 1873 – 7 May 1899) was an Ottoman princess, the daughter of Sultan Abd
+
+Q: Who was known by his stage name Aladin and helped organizations improve their performance as a consultant?
+Gold: Eenasul Fateh
+Pred: Eenasul Fateh
+Context snippet: Eenasul Fateh (Bengali: ঈনাসুল ফাতেহ ; born 3 April 1959), also known by his stage name Aladin, is a Bangladeshi-British cultural practitioner, magician, live artist and former international management consultant. Management consulting is the practice of helping organizations to improve their performance, operating primarily through the analysis of existing organizational problems and the development of plans for improvement. Title: Management consulting. Organizations may draw upon the services of management consultants for a number of reasons, including gaining external (and presumably objective) advice and access to the consultants' specialized expertise. Bordan Tkachuk ( ) is a British b
+
+Q: Are Random House Tower and 888 7th Avenue both used for real estate?
+Gold: no
+Pred: no
+Context snippet: The Random House Tower, also known as the Park Imperial Apartments, is a 52-story mixed-use tower in New York City, United States, that is used as the headquarters of book publisher Random House and a luxury apartment complex. Title: Random House Tower. 888 7th Avenue is a 628 ft (191m) tall modern-style office skyscraper in Midtown Manhattan which was completed in 1969 and has 46 floors. Title: 888 7th Avenue. 712 5th Avenue is a 650 ft skyscraper at 56th Street and Fifth Avenue in the Midtown neighborhood of Manhattan, New York City. Upon completion in 1902, it was one of the tallest buildings in the city at 20 floors high and one of only two skyscrapers north of 14th Street – the other be
+
+Q: Are both Dictyosperma, and Huernia described as a genus?
+Gold: yes
+Pred: yes
+Context snippet: The genus Huernia (family Apocynaceae, subfamily Asclepiadoideae) consists of stem succulents from Eastern and Southern Africa, first described as a genus in 1810. Dictyosperma is a monotypic genus of flowering plant in the palm family found in the Mascarene Islands in the Indian Ocean (Mauritius, Réunion and Rodrigues). Title: Dictyosperma. Title: Huernia. The sole species, Dictyosperma album, is widely cultivated in the tropics but has been farmed to near extinction in its native habitat. Genetically "Fokienia" is much closer to "Chamaecyparis", and not all researchers recognize "Fokienia" as a separate genus. Ehretia is a genus of flowering plants in the borage family, Boraginaceae. The g
+
+Q: When was Poison's album "Shut Up, Make Love" released?
+Gold: 2000
+Pred: 2000
+Context snippet: "Shut Up, Make Love" is a song by American rock band Poison; released in 2000, it was the first single presented to radio stations from their 2000 "Crack a Smile...and More! The single/sampler was released in February 2000 and featured five b-sides including the first single from the album "Shut Up, Make Love" and the four unplugged bonus tracks from the album: "Every Rose Has Its Thorn", "Talk Dirty to Me", "Your Mama Don't Dance" and "Something to Believe In". "Crack a Smile" is Poison's fifth studio album, released on March 14, 2000, and charting at #131 on The Billboard 200. Title: Poison (American band). The song was the first Poison single with lead guitarist Blues Saraceno. Title: Shu
+
+
+## partial_answer (5)
+
+Q: 2014 S/S is the debut album of a South Korean boy group that was formed by who?
+Gold: YG Entertainment
+Pred: Pledis Entertainment
+Context snippet: 2014 S/S is the debut album of South Korean group WINNER. The following is the discography of South Korean boy group BTS. This is the discography of South Korean boy group Seventeen. It was released on August 12, 2014 by the group's record label, YG Entertainment. The group debuted in South Korea on June 2013 with single album, "2 Cool 4 Skool", at number 5 on South Korean Week 31 Gaon Weekly Chart. Title: 2014 S/S. Seventeen (Hangul: 세븐틴), also stylized as SEVENTEEN or SVT, is a South Korean boy group formed by Pledis Entertainment in 2015. The group was formed by S.M. The first single released from the album was "Sanso Gateun Neo (Love Like Oxygen)" and won first place on "M Countdown" on 
+
+Q: Roger O. Egeberg was Assistant Secretary for Health and Scientific Affairs during the administration of a president that served during what years?
+Gold: 1969 until 1974
+Pred: 1969 to 1977
+Context snippet: His other roles included Assistant Secretary for Health and Scientific Affairs in the Department of Health, Education, and Welfare (now the United States Department of Health and Human Services) during the Nixon administration and Dean of the University of Southern California's medical school. Roger Olaf Egeberg, M.D. He also served as Assistant Secretary of State for American Republic Affairs for Presidents Franklin D. He served as a senior staff member for International Economic Affairs on the United States National Security Council from 1969 to 1977, where he was senior economic adviser to Henry Kissinger, General Brent Scowcroft and Zbigniew Brzezinski. (13 November 1902 – 13 September 1
+
+Q: The Livesey Hal War Memorial commemorates the fallen of which war, that had over 60 million casualties?
+Gold: World War II
+Pred: World War I
+Context snippet: The Livesey Hall War Memorial commemorates the fallen of World War I and World War II who had been employed by the South Suburban Gas Company of London. Title: Livesey Hall War Memorial. The Rainham War Memorial commemorates soldiers killed in both World Wars as well as civilian casualties of World War II. The memorial is a focal point for state functions, commemorating the war dead. The memorial commemorates 11,866 Commonwealth forces members who died during World War II. The War Memorial in Hanoi is located across the Ba Dinh Square, across the Ho Chi Minh Mausoleum and close to Hanoi Citadel. Title: York City War Memorial. Constructed in 1993 in a fusion of traditional Vietnamese and mode
+
+Q: Ellie Goulding worked with what other writers on her third studio album, Delirium?
+Gold: Max Martin, Savan Kotecha and Ilya Salmanzadeh
+Pred: Jim Eliot, Starsmith, Billboard, Justin Parker, MONSTA, Madeon and Mike
+Context snippet: Delirium is the third studio album by English singer and songwriter Ellie Goulding, released on 6 November 2015 by Polydor Records. The Delirium World Tour is the third headlining concert tour by British singer and songwriter Ellie Goulding to promote her third studio album, "Delirium" (2015). Title: Delirium (Ellie Goulding album). English singer and songwriter Ellie Goulding has recorded songs for three studio albums and guest features. Halcyon is the second studio album by English singer and songwriter Ellie Goulding, released on 5 October 2012 by Polydor Records. Title: List of songs recorded by Ellie Goulding. After signing a contract with record label Polydor Records in July 2009, Goul
+
+Q: What occupation do Chris Menges and Aram Avakian share?
+Gold: director
+Pred: film director
+Context snippet: Title: Chris Menges. Chris Menges BSC, ASC (born 15 September 1940) is an English cinematographer and film director. Title: Aram Avakian. Avakian (April 23, 1926 – January 17, 1987) was an Armenian-American film editor and director. He has conducted extensive field research. In Ethiopia, Lewis studied both the history of the Oromo (Galla) Kingdom of Jimma Abba Jifar and the lives of contemporary Oromos from 1958–60 and in 1965–66. Between 2000 and 2014, Aleksandar Bošković was teaching in the Post-graduate Program in Anthropology of the Faculty of Social Sciences (FDV), University of Ljubljana (Slovenia). His Philosophy "Amawtica Amarukiana Desestructuration" brings to the contemporary world
+
+
+## reasoning_or_extraction_failure (25)
+
+Q: What is the name of the fight song of the university whose main campus is in Lawrence, Kansas and whose branch campuses are in the Kansas City metropolitan area?
+Gold: Kansas Song
+Pred: Yes
+Context snippet: Kansas Song (We’re From Kansas) is a fight song of the University of Kansas. Two branch campuses are in the Kansas City metropolitan area: the Edwards Campus in Overland Park, and the university's medical school and hospital in Kansas City. Title: Kansas Song. Title: University of Kansas. The University of Kansas, often referred to as KU or Kansas, is a public research university in the U.S. Title: University of Missouri–Kansas City. The main campus in Lawrence, one of the largest college towns in Kansas, is on Mount Oread, the highest elevation in Lawrence. This district is a first-in-the-nation partnership between local and state governments, the university, and these nationally recognized
+
+Q: The football manager who recruited David Beckham managed Manchester United during what timeframe?
+Gold: from 1986 to 2013
+Pred: no
+Context snippet: James Ernest Mangnall (4 January 1866 – 13 January 1932) was an English football manager who started his career with Burnley and managed Manchester United between 1903–1912 and then went on to manage Manchester City from 1912–1924, and is the only man to date to have managed both clubs. Sir Alexander Matthew Busby, CBE, KCSG (26 May 1909 – 20 January 1994) was a Scottish football player and manager, who managed Manchester United between 1945 and 1969 and again for the second half of the 1970–71 season. The David Beckham Academy was a football school founded by England international David Beckham in 2005. Sir Alexander Chapman Ferguson, CBE (born 31 December 1941) is a Scottish former footbal
+
+Q: Which writer was from England, Henry Roth or Robert Erskine Childers?
+Gold: Robert Erskine Childers DSC
+Pred: yes
+Context snippet: Title: Robert Erskine Childers. Erskine Barton Childers (11 March 1929 – 25 August 1996) was an Irish writer, BBC correspondent and United Nations senior civil servant. Robert Erskine Childers DSC (25 June 1870 – 24 November 1922), universally known as Erskine Childers, was a British writer, whose works included the influential novel "The Riddle of the Sands", and a Fenian revolutionary who smuggled guns to Ireland in his sailing yacht "Asgard". He was the son of British Orientalist scholar Robert Caesar Childers; the cousin of Hugh Childers and Robert Barton; and the father of the fourth President of Ireland, Erskine Hamilton Childers. Molly married the writer and Irish nationalist, Robert 
+
+Q: Which other Mexican Formula One race car driver has held the podium besides the Force India driver born in 1990?
+Gold: Pedro Rodríguez
+Pred: yes
+Context snippet: Sergio Pérez, the only other Mexican to finish on the podium, currently races with Sahara Force India F1 Team . Title: Formula One drivers from Mexico. There have been six Formula One drivers from Mexico who have taken part in races since the championship began in 1950. Pedro Rodríguez is the most successful Mexican driver being the only one to have won a grand prix. He is a two-time Mexican Formula Three International champion and a Rookie of the Year Award winner in the Indy Lights de las Americas and Formula Vee Series. Sergio Pérez Mendoza (    ; born 26 January 1990) also known as "Checo" Pérez, is a Mexican racing driver, currently driving for Force India. Eduardo Troconis (born in Ver
+
+Q: What was the father of Kasper Schmeichel voted to be by the IFFHS in 1992?
+Gold: World's Best Goalkeeper
+Pred: yes
+Context snippet: Title: Kasper Schmeichel. He is the son of former Manchester United and Danish international goalkeeper Peter Schmeichel. Peter Bolesław Schmeichel MBE (] ; born 18 November 1963) is a Danish former professional footballer who played as a goalkeeper, and was voted the IFFHS World's Best Goalkeeper in 1992 and 1993. Kasper Peter Schmeichel (] ; born 5 November 1986) is a Danish professional footballer who plays as a goalkeeper for Premier League club Leicester City and the Denmark national team. He is also notable as the father of the musicians Jakob Hassler, Hans Leo Hassler and Kasper Hassler. Kasper Hvidt (born 6 February 1976 in Copenhagen) is a Danish retired handball goalkeeper, who las
+
+

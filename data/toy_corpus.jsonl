@@ -1,0 +1,8 @@
+{"chunk_id": "c1", "text": "HotpotQA is a benchmark for multi-hop question answering. It requires reasoning across multiple supporting facts from different documents."}
+{"chunk_id": "c2", "text": "Natural Questions is a question answering dataset based on real user queries issued to Google Search. It includes short and long answers."}
+{"chunk_id": "c3", "text": "Retrieval-Augmented Generation combines document retrieval with large language model generation. A RAG system often concatenates top-k retrieved chunks into the prompt."}
+{"chunk_id": "c4", "text": "Long prompts increase LLM prefill cost and latency. Token-budgeted generation tries to keep only the most useful evidence under a strict prompt budget."}
+{"chunk_id": "c5", "text": "Early-exit retrieval retrieves candidates in small batches and stops when evidence appears sufficient. This can reduce average retrieval cost and prompt length."}
+{"chunk_id": "c6", "text": "FAISS is a library for efficient similarity search, but for small semester projects exact cosine similarity with scikit-learn can be sufficient and easier to reproduce."}
+{"chunk_id": "c7", "text": "Ablation studies for this project should compare baseline fixed-topk retrieval, token-budget-only, early-exit-only, and the full combined system."}
+{"chunk_id": "c8", "text": "Evaluation metrics for a RAG system include end-to-end latency, prompt tokens per query, average k used in retrieval, and exact match or F1 quality metrics."}

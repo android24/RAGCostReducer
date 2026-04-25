@@ -1,0 +1,5 @@
+mode	n	em	f1	avg_latency_s	p50_latency_s	p95_latency_s	avg_k_used	avg_prompt_tokens	avg_evidence_tokens	avg_output_tokens
+baseline	100	0.1600	0.1778	0.3892	0.3748	0.4823	8.0000	451.5000	372.1400	3.6000
+early_exit_only	100	0.1400	0.1628	0.3557	0.3586	0.4702	7.2800	441.0300	359.2700	3.5600
+token_budget_only	100	0.1100	0.1267	0.3368	0.3277	0.4288	8.0000	311.7300	216.9300	3.1500
+full_system	100	0.1100	0.1317	0.3208	0.3223	0.4045	7.2800	311.5100	216.7100	3.1300

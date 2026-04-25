@@ -1,0 +1,12 @@
+{
+  "mode": "full_system",
+  "generator": "hf",
+  "hf_model": "google/flan-t5-base",
+  "em": 0.28,
+  "avg_latency": 0.583649162100628,
+  "avg_prompt_tokens": 285.89,
+  "avg_k_used": 5.64,
+  "meets_latency_slo": true,
+  "meets_token_slo": true,
+  "meets_quality_slo": true
+}

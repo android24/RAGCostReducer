@@ -1,0 +1,27 @@
+{
+  "total": 100,
+  "hits": 54,
+  "overall_recall": 0.54,
+  "per_type": {
+    "yesno": {
+      "count": 12,
+      "hits": 3,
+      "recall": 0.25
+    },
+    "entity_or_short_phrase": {
+      "count": 65,
+      "hits": 45,
+      "recall": 0.6923076923076923
+    },
+    "long_phrase": {
+      "count": 12,
+      "hits": 2,
+      "recall": 0.16666666666666666
+    },
+    "number": {
+      "count": 11,
+      "hits": 4,
+      "recall": 0.36363636363636365
+    }
+  }
+}

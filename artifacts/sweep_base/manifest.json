@@ -1,0 +1,386 @@
+[
+  {
+    "name": "baseline_maxk6_mink3_budget220",
+    "mode": "baseline",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 220,
+    "output": "artifacts/sweep_base/baseline_maxk6_mink3_budget220.jsonl"
+  },
+  {
+    "name": "baseline_maxk6_mink3_budget300",
+    "mode": "baseline",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 300,
+    "output": "artifacts/sweep_base/baseline_maxk6_mink3_budget300.jsonl"
+  },
+  {
+    "name": "baseline_maxk6_mink3_budget400",
+    "mode": "baseline",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 400,
+    "output": "artifacts/sweep_base/baseline_maxk6_mink3_budget400.jsonl"
+  },
+  {
+    "name": "baseline_maxk6_mink4_budget220",
+    "mode": "baseline",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 220,
+    "output": "artifacts/sweep_base/baseline_maxk6_mink4_budget220.jsonl"
+  },
+  {
+    "name": "baseline_maxk6_mink4_budget300",
+    "mode": "baseline",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 300,
+    "output": "artifacts/sweep_base/baseline_maxk6_mink4_budget300.jsonl"
+  },
+  {
+    "name": "baseline_maxk6_mink4_budget400",
+    "mode": "baseline",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 400,
+    "output": "artifacts/sweep_base/baseline_maxk6_mink4_budget400.jsonl"
+  },
+  {
+    "name": "baseline_maxk8_mink3_budget220",
+    "mode": "baseline",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 220,
+    "output": "artifacts/sweep_base/baseline_maxk8_mink3_budget220.jsonl"
+  },
+  {
+    "name": "baseline_maxk8_mink3_budget300",
+    "mode": "baseline",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 300,
+    "output": "artifacts/sweep_base/baseline_maxk8_mink3_budget300.jsonl"
+  },
+  {
+    "name": "baseline_maxk8_mink3_budget400",
+    "mode": "baseline",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 400,
+    "output": "artifacts/sweep_base/baseline_maxk8_mink3_budget400.jsonl"
+  },
+  {
+    "name": "baseline_maxk8_mink4_budget220",
+    "mode": "baseline",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 220,
+    "output": "artifacts/sweep_base/baseline_maxk8_mink4_budget220.jsonl"
+  },
+  {
+    "name": "baseline_maxk8_mink4_budget300",
+    "mode": "baseline",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 300,
+    "output": "artifacts/sweep_base/baseline_maxk8_mink4_budget300.jsonl"
+  },
+  {
+    "name": "baseline_maxk8_mink4_budget400",
+    "mode": "baseline",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 400,
+    "output": "artifacts/sweep_base/baseline_maxk8_mink4_budget400.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk6_mink3_budget220",
+    "mode": "early_exit_only",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 220,
+    "output": "artifacts/sweep_base/early_exit_only_maxk6_mink3_budget220.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk6_mink3_budget300",
+    "mode": "early_exit_only",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 300,
+    "output": "artifacts/sweep_base/early_exit_only_maxk6_mink3_budget300.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk6_mink3_budget400",
+    "mode": "early_exit_only",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 400,
+    "output": "artifacts/sweep_base/early_exit_only_maxk6_mink3_budget400.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk6_mink4_budget220",
+    "mode": "early_exit_only",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 220,
+    "output": "artifacts/sweep_base/early_exit_only_maxk6_mink4_budget220.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk6_mink4_budget300",
+    "mode": "early_exit_only",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 300,
+    "output": "artifacts/sweep_base/early_exit_only_maxk6_mink4_budget300.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk6_mink4_budget400",
+    "mode": "early_exit_only",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 400,
+    "output": "artifacts/sweep_base/early_exit_only_maxk6_mink4_budget400.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk8_mink3_budget220",
+    "mode": "early_exit_only",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 220,
+    "output": "artifacts/sweep_base/early_exit_only_maxk8_mink3_budget220.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk8_mink3_budget300",
+    "mode": "early_exit_only",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 300,
+    "output": "artifacts/sweep_base/early_exit_only_maxk8_mink3_budget300.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk8_mink3_budget400",
+    "mode": "early_exit_only",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 400,
+    "output": "artifacts/sweep_base/early_exit_only_maxk8_mink3_budget400.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk8_mink4_budget220",
+    "mode": "early_exit_only",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 220,
+    "output": "artifacts/sweep_base/early_exit_only_maxk8_mink4_budget220.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk8_mink4_budget300",
+    "mode": "early_exit_only",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 300,
+    "output": "artifacts/sweep_base/early_exit_only_maxk8_mink4_budget300.jsonl"
+  },
+  {
+    "name": "early_exit_only_maxk8_mink4_budget400",
+    "mode": "early_exit_only",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 400,
+    "output": "artifacts/sweep_base/early_exit_only_maxk8_mink4_budget400.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk6_mink3_budget220",
+    "mode": "token_budget_only",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 220,
+    "output": "artifacts/sweep_base/token_budget_only_maxk6_mink3_budget220.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk6_mink3_budget300",
+    "mode": "token_budget_only",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 300,
+    "output": "artifacts/sweep_base/token_budget_only_maxk6_mink3_budget300.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk6_mink3_budget400",
+    "mode": "token_budget_only",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 400,
+    "output": "artifacts/sweep_base/token_budget_only_maxk6_mink3_budget400.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk6_mink4_budget220",
+    "mode": "token_budget_only",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 220,
+    "output": "artifacts/sweep_base/token_budget_only_maxk6_mink4_budget220.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk6_mink4_budget300",
+    "mode": "token_budget_only",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 300,
+    "output": "artifacts/sweep_base/token_budget_only_maxk6_mink4_budget300.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk6_mink4_budget400",
+    "mode": "token_budget_only",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 400,
+    "output": "artifacts/sweep_base/token_budget_only_maxk6_mink4_budget400.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk8_mink3_budget220",
+    "mode": "token_budget_only",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 220,
+    "output": "artifacts/sweep_base/token_budget_only_maxk8_mink3_budget220.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk8_mink3_budget300",
+    "mode": "token_budget_only",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 300,
+    "output": "artifacts/sweep_base/token_budget_only_maxk8_mink3_budget300.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk8_mink3_budget400",
+    "mode": "token_budget_only",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 400,
+    "output": "artifacts/sweep_base/token_budget_only_maxk8_mink3_budget400.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk8_mink4_budget220",
+    "mode": "token_budget_only",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 220,
+    "output": "artifacts/sweep_base/token_budget_only_maxk8_mink4_budget220.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk8_mink4_budget300",
+    "mode": "token_budget_only",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 300,
+    "output": "artifacts/sweep_base/token_budget_only_maxk8_mink4_budget300.jsonl"
+  },
+  {
+    "name": "token_budget_only_maxk8_mink4_budget400",
+    "mode": "token_budget_only",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 400,
+    "output": "artifacts/sweep_base/token_budget_only_maxk8_mink4_budget400.jsonl"
+  },
+  {
+    "name": "full_system_maxk6_mink3_budget220",
+    "mode": "full_system",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 220,
+    "output": "artifacts/sweep_base/full_system_maxk6_mink3_budget220.jsonl"
+  },
+  {
+    "name": "full_system_maxk6_mink3_budget300",
+    "mode": "full_system",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 300,
+    "output": "artifacts/sweep_base/full_system_maxk6_mink3_budget300.jsonl"
+  },
+  {
+    "name": "full_system_maxk6_mink3_budget400",
+    "mode": "full_system",
+    "max_k": 6,
+    "min_k": 3,
+    "budget": 400,
+    "output": "artifacts/sweep_base/full_system_maxk6_mink3_budget400.jsonl"
+  },
+  {
+    "name": "full_system_maxk6_mink4_budget220",
+    "mode": "full_system",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 220,
+    "output": "artifacts/sweep_base/full_system_maxk6_mink4_budget220.jsonl"
+  },
+  {
+    "name": "full_system_maxk6_mink4_budget300",
+    "mode": "full_system",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 300,
+    "output": "artifacts/sweep_base/full_system_maxk6_mink4_budget300.jsonl"
+  },
+  {
+    "name": "full_system_maxk6_mink4_budget400",
+    "mode": "full_system",
+    "max_k": 6,
+    "min_k": 4,
+    "budget": 400,
+    "output": "artifacts/sweep_base/full_system_maxk6_mink4_budget400.jsonl"
+  },
+  {
+    "name": "full_system_maxk8_mink3_budget220",
+    "mode": "full_system",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 220,
+    "output": "artifacts/sweep_base/full_system_maxk8_mink3_budget220.jsonl"
+  },
+  {
+    "name": "full_system_maxk8_mink3_budget300",
+    "mode": "full_system",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 300,
+    "output": "artifacts/sweep_base/full_system_maxk8_mink3_budget300.jsonl"
+  },
+  {
+    "name": "full_system_maxk8_mink3_budget400",
+    "mode": "full_system",
+    "max_k": 8,
+    "min_k": 3,
+    "budget": 400,
+    "output": "artifacts/sweep_base/full_system_maxk8_mink3_budget400.jsonl"
+  },
+  {
+    "name": "full_system_maxk8_mink4_budget220",
+    "mode": "full_system",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 220,
+    "output": "artifacts/sweep_base/full_system_maxk8_mink4_budget220.jsonl"
+  },
+  {
+    "name": "full_system_maxk8_mink4_budget300",
+    "mode": "full_system",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 300,
+    "output": "artifacts/sweep_base/full_system_maxk8_mink4_budget300.jsonl"
+  },
+  {
+    "name": "full_system_maxk8_mink4_budget400",
+    "mode": "full_system",
+    "max_k": 8,
+    "min_k": 4,
+    "budget": 400,
+    "output": "artifacts/sweep_base/full_system_maxk8_mink4_budget400.jsonl"
+  }
+]

@@ -1,0 +1,7 @@
+category	count	fraction
+retrieval_failure	34	0.3400
+reasoning_or_extraction_failure	25	0.2500
+ambiguity_or_wrong_entity	19	0.1900
+correct	14	0.1400
+partial_answer	5	0.0500
+yesno_reasoning_error	3	0.0300

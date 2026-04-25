@@ -1,0 +1,6 @@
+group	count	hits	recall
+overall	100	54	0.5400
+yesno	12	3	0.2500
+entity_or_short_phrase	65	45	0.6923
+long_phrase	12	2	0.1667
+number	11	4	0.3636
